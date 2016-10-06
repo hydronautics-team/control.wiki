@@ -1,4 +1,5 @@
 _for dummies_  
+  
 1. **Download and install latest QT Creator**  
 I've downloaded it from [here](http://www.qt.io/ru/download-open-source/). It was qt-opensource-windows-x86-mingw492-5.5.1.exe.  
 Linux: before launching .run file, you need to run `chmod +x filename` command  

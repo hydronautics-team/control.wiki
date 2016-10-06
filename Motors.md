@@ -1,4 +1,4 @@
-There are 8 motors: 4 horizontal (H) and 4 vertical (V).
+There are 8 motors: 4 horizontal (H) and 4 vertical (V).  
 Positive direction of the rotation of the motor is the direction, when fluid flows from the back side of the motor.  
 They are marked as follows:
   

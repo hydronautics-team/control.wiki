@@ -6,4 +6,3 @@ There are links to pages, explaining the code and some peculiarities of device.
 ### [Joysticks](https://github.com/hidronautics/control/wiki/Joysticks)  
 ### [Motors](https://github.com/hidronautics/control/wiki/Motors)  
 ### [Connection](https://github.com/hidronautics/control/wiki/Connection)  
-Russian text will be soon replaced by english.

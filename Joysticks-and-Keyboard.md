@@ -25,3 +25,5 @@ It's layout and positive directions used in the code are shown on the picture:
 "v" - разжать схват  
 "PgDn" - поднять камеру  
 "PgUp" - опустить камеру  
+"b" - активировать Bluetooth
+"n" - активировать нижний свет

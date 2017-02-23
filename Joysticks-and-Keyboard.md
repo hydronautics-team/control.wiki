@@ -4,7 +4,7 @@ It's layout and positive directions used in the code are shown on the picture:
   
 # Keyboard  
 
-"-" - понизить чувствительность 
+"-" - понизить чувствительность  
 "=" - повысить чувствительность  
 "w" - двигаться вперёд (марш +)  
 "s" - двигаться назад (марш -)  

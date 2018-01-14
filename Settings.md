@@ -1,4 +1,4 @@
-Setting are held in **JSON**-file. It must be located at "build"-folder, for example "build-Iceberg-Desktop_Qt_5_10_0_MinGW_32bit-Debug". It's usually located next to "control" folder with source code.  
+Setting are held in **JSON**-file (`config.json`). It must be located at "build"-folder, for example "build-Iceberg-Desktop_Qt_5_10_0_MinGW_32bit-Debug". It's usually located next to "control" folder with source code.  
 There are 8 objects, representing every [motor](https://github.com/hidronautics/control/wiki/Motors)  
 This is an example of one of this objects:  
 `{`  

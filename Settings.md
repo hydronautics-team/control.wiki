@@ -13,4 +13,16 @@ _"enabled"_ - state of the motor (true/false)
 _"inverse"_ - is motor connected inverse (true/false)  
 _"slot"_ - position of motor data in the message to onboard controller (0-7 inclusively)  
 _"k_backward"_ - speed coefficient for reverse rotation of the [motor](https://github.com/hidronautics/control/wiki/Motors) in "code" position (double from 0.0 to 1.0)  
-_"k_forward"_ - speed coefficient for straight rotation of the [motor](https://github.com/hidronautics/control/wiki/Motors) in "code" position (double from 0.0 to 1.0)  
+_"k_forward"_ - speed coefficient for straight rotation of the [motor](https://github.com/hidronautics/control/wiki/Motors) in "code" position (double from 0.0 to 1.0) 
+  
+Stabilization koefficients are held under "stabilization" block. There are 4 child-blocks (depth, pitch, roll, yaw) with parameters shown below (protocol v.3):  
+`"stabilization": {`  
+`        "depth": {`  
+`            "iborders": 0.0,`  
+`            "igain": 0.0,`  
+`            "k1": 0.0,`  
+`            "k2": 0.0,`  
+`            "k3": 0.0,`  
+`            "k4": 0.0,`  
+`            "pgain": 0.0`  
+`        }, `  
